@@ -20,7 +20,7 @@ Computer Science student at **Brigham Young University** (graduating April 2027)
 
 ## 🛠️ Projects
 
-**🏥 [Emergency Triage Prediction](https://github.com/tmoessing/byu_aia_kaggle_triagegeist)** · BYU AI Association · Winter 2026<br>
+**🏥 [Emergency Triage Prediction](https://github.com/tmoessing/byu-aia-kaggle-triagegeist)** · BYU AI Association · Winter 2026<br>
 Competed on a three-person team in a Kaggle competition, building a model that predicts emergency department triage acuity from initial patient data like vital signs and reported symptoms. Featured in BYU's *Daily Universe*.<br>
 `Python` `Machine Learning` `Kaggle` `Predictive Modeling`
 
@@ -37,7 +37,7 @@ Full-stack chess app with a networked client-server architecture: a command-line
 `Java` `Client-Server` `Networking`
 
 **🗣️ Amazon Alexa Skills** · 2017–2021<br>
-Designed and built 8 Alexa voice apps used by 10,000+ people worldwide, each end to end with Python, AWS Lambda, DynamoDB, and the Alexa Skills Kit. Includes [Coin Collection](https://github.com/tmoessing/Coin-Collection) and [Santa's Workshop](https://github.com/tmoessing/Santas_Workshop).<br>
+Designed and built 8 Alexa voice apps used by 10,000+ people worldwide, each end to end with Python, AWS Lambda, DynamoDB, and the Alexa Skills Kit. Includes [Coin Collection](https://github.com/tmoessing/coin-collection) and [Santa's Workshop](https://github.com/tmoessing/santas-workshop).<br>
 `Python` `AWS Lambda` `DynamoDB` `Serverless` `Voice UI`
 
 **🤖 National Robotics League Battle Bot** · 2019–2020<br>
