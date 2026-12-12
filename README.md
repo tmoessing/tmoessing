@@ -32,7 +32,7 @@ A top-down farm-animal roguelike with custom gameplay mechanics and backend syst
 A custom personal workspace built with AI-assisted development that organizes goals as software sprints and applies agile methods to personal planning.<br>
 `TypeScript` `AI-Assisted Development` `Agile` `Product Design`
 
-**♟️ [Chess](https://github.com/tmoessing/chess)** · BYU CS 240<br>
+**♟️ Chess** · BYU CS 240<br>
 Full-stack chess app with a networked client-server architecture: a command-line client and a server that manages users and games.<br>
 `Java` `Client-Server` `Networking`
 
